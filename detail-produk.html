@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Produk - Pashmina</title>
+    <link rel="stylesheet" href="style-detail.css">
+</head>
+<body>
+
+    <div class="container-detail">
+        <div class="kolom-foto">
+            <img id="foto-utama" src="hijab ashmina hitam.jpeg" alt="Pashmina">
+        </div>
+
+        <div class="kolom-info">
+            <h1 class="nama-produk">Pashmina Viscose</h1>
+            <p class="harga">Rp 50.000</p>
+            <p class="stok">Stok: 1002</p>
+
+            <div class="section-warna">
+                <h3>WARNA :</h3>
+                <div class="varian-warna">
+                    <button class="btn-warna aktif" data-warna="HITAM" img src="hijab ashmina hitam.jpeg">Hitam</button>
+                    <button class="btn-warna" data-warna="PUTIH" data-foto="https://images.unsplash.com/photo-1618220179428-22790b461013?w=600">Putih</button>
+                    <button class="btn-warna" data-warna="CREAM" data-foto="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?w=600">Cream</button>
+                    <button class="btn-warna" data-warna="COKLAT" data-foto="https://images.unsplash.com/photo-1509281373149-e957c6296406?w=600">Coklat</button>
+                    <button class="btn-warna" data-warna="FRAPPUCCINO" data-foto="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600">Frappuccino</button>
+                    <button class="btn-warna" data-warna="KHAKI" data-foto="https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?w=600">Khaki</button>
+                    <button class="btn-warna" data-warna="ABU-ABU" data-foto="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600">Abu-abu</button>
+                </div>
+            </div>
+
+            <div class="warna-terpilih-container">
+                <span id="label-warna-aktif">HITAM</span>
+            </div>
+
+            <div class="section-aksi">
+                <div class="input-jumlah">
+                    <button id="kurang">-</button>
+                    <input type="number" id="jumlah" value="1" min="1">
+                    <button id="tambah">+</button>
+                </div>
+                <div class="tombol-wrapper">
+                    <button class="btn-beli">Beli Sekarang</button>
+                    <button class="btn-keranjang">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="spesifikasi">
+                <h3>Spesifikasi Produk :</h3>
+                <ul>
+                    <li>🌸 Material: Viscose Premium</li>
+                    <li>🌸 Cutting: Persegi Panjang</li>
+                    <li>🌸 Finishing: Jahit Tepi Rapih</li>
+                    <li>🌸 Karakteristik: Bahan jatuh, mudah dibentuk, dan tidak panas</li>
+                    <li>🌸 Berat: 150 gr</li>
+                </ul>
+                <p class="nb">*NB: Kemiripan warna 90% karena faktor pencahayaan layar hp masing-masing.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const tombolWarna = document.querySelectorAll('.btn-warna');
+        const fotoUtama = document.getElementById('foto-utama');
+        const labelWarnaAktif = document.getElementById('label-warna-aktif');
+
+        tombolWarna.forEach(button => {
+            button.addEventListener('click', function() {
+                // 1. Atur class aktif pada tombol
+                tombolWarna.forEach(btn => btn.classList.remove('aktif'));
+                this.classList.add('aktif');
+                
+                // 2. Ganti link gambar sesuai warna yang diklik
+                const fotoBaru = this.getAttribute('data-foto');
+                fotoUtama.src = fotoBaru;
+
+                // 3. Ganti teks indikator warna di atas tombol jumlah (Sesuai mockup kamu)
+                const namaWarnaBaru = this.getAttribute('data-warna');
+                labelWarnaAktif.textContent = namaWarnaBaru;
+            });
+        });
+
+        // Script Tambah Kurang Angka Jumlah
+        const inputJumlah = document.getElementById('jumlah');
+        document.getElementById('tambah').addEventListener('click', () => {
+            inputJumlah.value = parseInt(inputJumlah.value) + 1;
+        });
+        document.getElementById('kurang').addEventListener('click', () => {
+            if(inputJumlah.value > 1) {
+                inputJumlah.value = parseInt(inputJumlah.value) - 1;
+            }
+        });
+    </script>
+</body>
+</html>

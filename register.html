@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-box">
+
+    <h2>Register</h2>
+
+    <form id="registerForm">
+
+        <input type="text"
+        id="nama"
+        placeholder="Nama Lengkap"
+        required>
+
+        <input type="email"
+        id="email"
+        placeholder="Email"
+        required>
+
+        <input type="text"
+        placeholder="Nomor WhatsApp">
+
+        <input type="password"
+        id="password"
+        placeholder="Password"
+        required>
+
+        <input type="password"
+        id="konfirmasi"
+        placeholder="Konfirmasi Password"
+        required>
+
+        <button type="submit">
+            Daftar
+        </button>
+
+    </form>
+
+</div>
+
+<div id="successModal" class="modal">
+    <div class="modal-content">
+        <h2>🎉 Registrasi Berhasil</h2>
+        <p>Selamat, akun Anda berhasil dibuat.</p>
+
+        <button onclick="keAkun()">
+            OK
+        </button>
+    </div>
+</div>
+
+</body>
+</html>

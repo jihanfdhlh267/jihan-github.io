@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Daffi Hijab Store</title>
+    <link rel="stylesheet" href="style-checkout.css">
+</head>
+<body>
+
+    <div class="container-checkout">
+        
+        <div class="kolom-kiri">
+            <h2>Daffi Hijab</h2>
+            
+            <div class="breadcrumb">
+                <span class="aktif">Informasi Pembeli</span> &gt; <span>Metode Pengiriman</span> &gt; <span>Metode Pembayaran</span>
+            </div>
+
+            <form>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="john@connor.com" required>
+                    <div class="checkbox-wrapper">
+                        <input type="checkbox" id="newsletter" checked>
+                        <label for="newsletter">Berlangganan ke newsletter</label>
+                    </div>
+                </div>
+
+                <h3>Alamat Pengiriman</h3>
+
+                <div class="form-group">
+                    <label for="nama">Nama</label>
+                    <input type="text" id="nama" placeholder="John" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="kota">Kota/Kabupaten</label>
+                    <input type="text" id="kota" placeholder="DKI Jakarta, Jakarta Pusat, Jakarta Pusat" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="alamat">Alamat</label>
+                    <input type="text" id="alamat" placeholder="22 Jump Street" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="kodepos">Kode Pos</label>
+                        <input type="text" id="kodepos" placeholder="12345" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telepon">Telepon</label>
+                        <input type="text" id="telepon" placeholder="+628114902322" required>
+                    </div>
+                </div>
+
+                <div class="checkbox-wrapper dropship">
+                    <input type="checkbox" id="dropshipper">
+                    <label for="dropshipper">Kirim sebagai dropshipper</label>
+                </div>
+
+                <button type="submit" class="btn-lanjutkan">Lanjutkan</button>
+            </form>
+        </div>
+
+        <div class="kolom-kanan">
+            
+            <div class="produk-ringkasan">
+                <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=150" alt="Produk">
+                <div class="info-ringkasan">
+                    <h4>HAPPY 2</h4>
+                    <p class="warna-opsi">WARNA: EMERALD</p>
+                    <p class="harga-kecil">79.900</p>
+                </div>
+                <div class="qty-box">
+                    <button>-</button>
+                    <input type="number" value="1" min="1">
+                    <button>+</button>
+                </div>
+            </div>
+
+            <div class="form-group catatan-section">
+                <label for="catatan">Catatan untuk penjual</label>
+                <textarea id="catatan" rows="2" placeholder="Tambahkan catatan kamu di sini"></textarea>
+            </div>
+
+            <div class="coupon-section">
+                <label for="kupon">Kode Kupon</label>
+                <div class="coupon-input">
+                    <input type="text" id="kupon" placeholder="Kode">
+                    <button type="button" class="btn-cari">Cari</button>
+                </div>
+            </div>
+
+            <hr class="pembatas">
+
+            <div class="total-section">
+                <span class="txt-total">Total</span>
+                <span class="angka-total">Rp 79.900</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

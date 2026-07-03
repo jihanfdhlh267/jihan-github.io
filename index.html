@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hanztri.id</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    
+    <nav>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="keranjang.html">Keranjang</a>
+        <a href="akun.html">Akun</a>
+
+        <div class="dropdown">
+            <button class="dropbtn">
+                Kategori ▼
+            </button>
+
+            <div class="dropdown-content">
+                <a href="#">Hijab Pashmina</a>
+                <a href="#">Hijab Bergo</a>
+                <a href="#">Hijab Segi Empat</a>
+            </div>
+        </div>
+
+        <a href="mitra.html" class="mitra">
+            Daftar Mitra
+        </a>
+    </nav>
+</header>
+
+<!-- SLIDER -->
+<section class="slider">
+
+    <div class="slide active">
+        <img src="banner hanztri.png">
+    </div>
+
+    <div class="slide">
+        <img src="banner hanztri.png">
+    </div>
+
+</section>
+
+<!-- BEST SELLER -->
+<div class="judul">
+    BEST SELLER
+</div>
+
+<section class="produk-grid">
+
+    <div class="card">
+    <img src="hijab viscose.jpeg">
+
+    <h3>Pashmina Viscose</h3>
+    <p class="harga">Rp 50.000</p>
+
+    <button onclick="beliProduk(
+    'Pashmina Viscose',
+    50000,
+    'images/produk1.jpg'
+    )">
+        Beli Sekarang
+    </button>
+</div>
+    <div class="card">
+    <img src="hijab cerutty.jpeg">
+
+    <h3>Pashmina Cerutty Babydoll</h3>
+    <p class="harga">Rp 40.000</p>
+
+    <button onclick="beliProduk(
+    'Pashmina Ceruttyb Babydoll',
+    40000,
+    'images/produk2.jpg'
+    )">
+        Beli Sekarang
+    </button>
+</div>
+
+    <div class="card">
+    <img src="hijab crinkle.jpeg">
+
+    <h3>Pashmina Crinkle</h3>
+    <p class="harga">Rp 35.000</p>
+
+    <button onclick="beliProduk(
+    'Pashmina Crinkle',
+    35000,
+    'images/produk3.jpg'
+    )">
+        Beli Sekarang
+    </button>
+</div>
+
+    <div class="card">
+    <img src="hijab bella.jpeg">
+
+    <h3>Bella Square</h3>
+    <p class="harga">Rp 25.000</p>
+
+    <button onclick="beliProduk(
+    'Bella Square',
+    25000,
+    'images/produk4.jpg'
+    )">
+        Beli Sekarang
+    </button>
+</div>
+
+    <div class="card">
+    <img src="hijab remium.jpeg">
+
+    <h3>Segi Empat Premium</h3>
+    <p class="harga">Rp 30.000</p>
+
+    <button onclick="beliProduk(
+    'Segi Empat Premium',
+    30000,
+    'images/produk5.jpg'
+    )">
+        Beli Sekarang
+    </button>
+</div>
+
+    <div class="card">
+    <img src="hijab sort s.jpeg">
+
+    <h3>Bergo Sport S</h3>
+    <p class="harga">Rp 32.000</p>
+
+    <button onclick="beliProduk(
+    'SBergo Sport S',
+    32000,
+    'images/produk6.jpg'
+    )">
+        Beli Sekarang
+    </button>
+</div>
+
+</section>
+
+<div class="lihat">
+    <button>Lihat Lagi</button>
+</div>
+
+<!-- NEW PRODUK -->
+<div class="judul">
+    NEW PRODUK
+</div>
+
+<section class="produk-grid">
+
+    <div class="card">
+    <img src="hijab sort s.jpeg">
+
+    <h3>Bergo Sport M</h3>
+    <p class="harga">Rp 32.000</p>
+
+    <button onclick="beliProduk(
+    'SBergo Sport M',
+    32000,
+    'images/produk7.jpg'
+    )">
+        Beli Sekarang
+    </button>
+</div>
+    <div class="card">
+    <img src="hijab sort xl.jpeg">
+
+    <h3>Bergo Sport XL</h3>
+    <p class="harga">Rp 35.000</p>
+
+    <button onclick="beliProduk(
+    'SBergo Sport XL',
+    35000,
+    'images/produk8.jpg'
+    )">
+        Beli Sekarang
+    </button>
+</div>
+
+    <div class="card">
+    <img src="hijab sort l.jpeg">
+
+    <h3>Bergo Sport L</h3>
+    <p class="harga">Rp 35.000</p>
+
+    <button onclick="beliProduk(
+    'SBergo Sport L',
+    35000,
+    'images/produk9.jpg'
+    )">
+        Beli Sekarang
+    </button>
+</div>
+
+</section>
+
+<!-- SEARCH -->
+<div class="search-box">
+    <input type="text" placeholder="Cari">
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>Links</h3>
+            <a href="#">Home</a>
+            <a href="#">Blog</a>
+            <a href="#">Daftar Produk</a>
+            <a href="#">Konfirmasi Pembayaran</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Social Media</h3>
+
+            <div class="sosmed">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-tiktok"></i>
+
+            </div>
+        </div>
+
+        <div class="footer-box">
+            <h3>Alamat</h3>
+
+            <p>
+                <i class="fa fa-phone"></i>
+                0819-3087-6496
+            </p>
+
+            <p>
+                <i class="fa fa-envelope"></i>
+                admin@hanztri.id
+            </p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        ©2026 Hijab by Hanztri.id Inc.
+    </div>
+
+</footer>
+
+<!-- WA FLOAT -->
+<a href="#" class="wa">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
